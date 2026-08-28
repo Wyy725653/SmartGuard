@@ -1,0 +1,66 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lv_conf.h
+my_include.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/my_include.h
+
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/lv_version.h
+
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/draw/sw/blend/arm2d/lv_blend_arm2d.h
+../../../../lv_conf_internal.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/lv_conf_internal.h
+arm_2d.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/draw/sw/blend/arm2d/arm_2d.h
+__arm_2d_impl.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/draw/sw/blend/arm2d/__arm_2d_impl.h
+
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/draw/sw/blend/helium/lv_blend_helium.S
+lv_blend_helium.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/draw/sw/blend/helium/lv_blend_helium.h
+
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/draw/sw/blend/helium/lv_blend_helium.h
+Pre_Include_Global.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/draw/sw/blend/helium/Pre_Include_Global.h
+lv_conf_cmsis.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/draw/sw/blend/helium/lv_conf_cmsis.h
+../../../../lv_conf_internal.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/lv_conf_internal.h
+../arm2d/lv_blend_arm2d.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/draw/sw/blend/arm2d/lv_blend_arm2d.h
+
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/draw/sw/blend/neon/lv_blend_neon.S
+lv_blend_neon.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/draw/sw/blend/neon/lv_blend_neon.h
+
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/draw/sw/blend/neon/lv_blend_neon.h
+../../../../lv_conf_internal.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/lv_conf_internal.h
+
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/lv_conf_internal.h
+lv_conf_kconfig.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/lv_conf_kconfig.h
+lv_conf.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/lv_conf.h
+../../lv_conf.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lv_conf.h
+my_include.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/my_include.h
+
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/lv_conf_kconfig.h
+sdkconfig.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/sdkconfig.h
+esp_attr.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/src/esp_attr.h
+nuttx/config.h
+-
+../lv_version.h
+/mnt/hgfs/111yueqian/简历内容/Automatic speech recognition/lvgl/lv_version.h
+lv_rt_thread_conf.h
+-
+

@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/mnt/hgfs/111yueqian/\u7b80\u5386\u5185\u5bb9/Automatic speech recognition/build/cmake_install.cmake",
+		"/mnt/hgfs/111yueqian/\u7b80\u5386\u5185\u5bb9/Automatic speech recognition/build/lvgl/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
